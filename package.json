@@ -1,0 +1,16 @@
+{
+  "name": "paperio-online",
+  "version": "1.0.0",
+  "description": "Real-time online multiplayer Paper.io game",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.21.3"
+  }
+}
+

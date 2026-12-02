@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+*.backup.js
+*.before-*.js
+*.current-good.js
+*.ruined-current.js
+*.RECOVERY-BASELINE.js
+*.multiplayer-backup.js
+*.multiplayer-current-good.js
+.DS_Store
+Thumbs.db
